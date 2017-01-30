@@ -31,3 +31,4 @@ argumentBag.SuppressErrors = false;
 /* VM arguments */
 argumentBag.VmArguments = new[] { new VmArgument("vm key", "vm value");}
 ```
+The complete list of arguments can be found here: [KnimeNet](http://knimenet.steven-england.info) --> ArgumentBag
