@@ -36,3 +36,9 @@ argumentBag.SuppressErrors = false;
 /* VM arguments */
 argumentBag.VmArguments = new[] { new VmArgument("vm key", "vm value");}
 ```
+## Initialisation from JSON
+You can create an ArgumentBag from a JSON string like this:
+```csharp
+var json = "{ ... JSON string here ... }";
+var argumentBag = ArgumentBag.FromJson(json);
+```
