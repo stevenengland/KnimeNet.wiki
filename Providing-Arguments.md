@@ -42,7 +42,7 @@ You can create an ArgumentBag from a JSON string like this:
 var json = "{ ... JSON string here ... }";
 var argumentBag = ArgumentBag.FromJson(json);
 ```
-## Use an native argument string
+## Use an native Argument String
 You could also use the plain old argument string instead of the one created from the properties.
 ```csharp
 var argumentBag = new ArgumentBag("-reset -nosplash ...");
