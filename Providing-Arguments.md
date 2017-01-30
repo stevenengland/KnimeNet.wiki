@@ -1,3 +1,8 @@
+Info: The complete list of arguments can be found here: [KnimeNet](http://knimenet.steven-england.info) --> ArgumentBag
+
+***
+
+
 To get the most out of KnimeNet you obviously want to execute workflows with custom Arguments. A standard command line call to KNIME would look like this:
 ```shell
 knime -nosplash -application org.knime.product.KNIME_BATCH_APPLICATION -workflowDir="workspace/Knime_project"
@@ -31,4 +36,3 @@ argumentBag.SuppressErrors = false;
 /* VM arguments */
 argumentBag.VmArguments = new[] { new VmArgument("vm key", "vm value");}
 ```
-The complete list of arguments can be found here: [KnimeNet](http://knimenet.steven-england.info) --> ArgumentBag
