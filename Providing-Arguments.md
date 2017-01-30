@@ -1,0 +1,1 @@
+To get the most out of KnimeNet you obviously want to execute workflows with custom Arguments.
