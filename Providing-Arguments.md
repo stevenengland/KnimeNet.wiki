@@ -28,4 +28,6 @@ These are arguments that KNIME inherits from [Eclipse](http://help.eclipse.org/n
 var argumentBag = new ArgumentBag();
 /* flags */
 argumentBag.SuppressErrors = false;
+/* VM arguments */
+argumentBag.VmArguments = new[] { new VmArgument("vm key", "vm value");}
 ```
