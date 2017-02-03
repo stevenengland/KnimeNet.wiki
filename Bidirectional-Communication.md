@@ -13,6 +13,7 @@ Then you might process this message e.g. in an event handler
 private static void OnOutputReceived(object sender, TextWriterEventArgs e)
 {
     /* receive the outputs from KNIME */
-    Console.WriteLine("Output: " + e.Data);
+    MessageRouter.Examine(e.Data); // e.Data = "Output: WARN   KNIME-Worker-2 JSnippet   <NodeWarning><Code>99</Code></NodeWarning>"
 }
 ```
+and instruct KnimeNet to do whatever you want based on the received messages.
